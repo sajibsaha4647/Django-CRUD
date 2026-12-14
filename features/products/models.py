@@ -19,7 +19,7 @@ class Product(models.Model):
 
    # ১. Details পেজের জন্য (Django-র স্ট্যান্ডার্ড নাম)
     def get_absolute_url(self):
-        return reverse('products:details', args=[self.pk])
+        return reverse('products:detail', args=[self.pk])
 
     # ২. Delete করার জন্য (তোমার নিজের বানানো মেথড)
     def get_delete_url(self):
